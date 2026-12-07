@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/RockefellerArchiveCenter/digitized_image_notifications/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([df94179](https://github.com/RockefellerArchiveCenter/digitized_image_notifications/commit/df9417973af56bb585b447e0e918d47d18159cc1))
+* **deps:** Scheduled dependency updates ([4ec9a49](https://github.com/RockefellerArchiveCenter/digitized_image_notifications/commit/4ec9a498f89695a192626b52caa817169f626042))
+
 ## [1.0.2](https://github.com/RockefellerArchiveCenter/digitized_image_notifications/compare/v1.0.1...v1.0.2) (2026-11-02)
 
 
